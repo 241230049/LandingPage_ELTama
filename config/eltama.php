@@ -9,7 +9,7 @@ return [
     | WhatsApp, atau akun media sosial tanpa perlu menyentuh kode tampilan.
     */
     'business' => [
-        'name' => 'eL Tama',
+        'name' => 'eLTama',
         'category' => 'Coffee Shop',
         'address' => 'Jalan Raya, Sengkubang, Kec. Mempawah Hilir',
         'region' => 'Kab. Mempawah, Kalimantan Barat 78919',
@@ -20,8 +20,8 @@ return [
         'hours_note' => 'Buka setiap hari',
         'whatsapp_display' => '0813-5005-6164',
         'whatsapp_number' => '6281350056164',
-        'instagram_handle' => 'eltama_coffe',
-        'instagram_url' => 'https://www.instagram.com/eltama_coffe/',
+        'instagram_handle' => 'eltama_coffee',
+        'instagram_url' => 'https://www.instagram.com/eltama_coffee/',
         'maps_embed_url' => 'https://www.google.com/maps?q=0.421859,108.946733&z=17&output=embed',
         'maps_link' => 'https://maps.app.goo.gl/JUnvw7GcfLQZDHX6A',
     ],
@@ -32,8 +32,8 @@ return [
     |--------------------------------------------------------------------------
     */
     'seo' => [
-        'title' => 'eL Tama — Coffee Shop di Sengkubang, Mempawah Hilir, Kab. Mempawah',
-        'description' => 'eL Tama adalah kedai kopi di Jalan Raya, Sengkubang, Kec. Mempawah Hilir, Kab. Mempawah, Kalimantan Barat 78919. Buka setiap hari pukul 09.00 - 23.00 WIB.',
+        'title' => 'eLTama — Coffee Shop di Sengkubang, Mempawah Hilir, Kab. Mempawah',
+        'description' => 'eLTama adalah kedai kopi di Jalan Raya, Sengkubang, Kec. Mempawah Hilir, Kab. Mempawah, Kalimantan Barat 78919. Buka setiap hari pukul 09.00 - 23.00 WIB.',
         'og_image' => '/images/hero/eltama-hero.jpg',
     ],
 
