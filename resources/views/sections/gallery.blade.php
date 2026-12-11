@@ -1,5 +1,7 @@
+
 <section id="galeri" class="bg-cream-50 py-16 sm:py-24">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+
         <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end" data-reveal>
             <x-section-heading
                 eyebrow="Galeri Suasana"
@@ -17,14 +19,30 @@
             </a>
         </div>
 
-        {{-- Tata Letak Editorial Bento --}}
-        <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-reveal>
+        {{-- Editorial Gallery Layout --}}
+        <div
+            class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 md:grid-rows-[280px_280px]"
+            data-reveal
+        >
             @foreach ($gallery as $index => $photo)
+
+                @php
+                    $isNature = $photo['title'] === "Nature's Corner";
+                    $isBehind = $photo['title'] === "Behind Every Cup";
+                @endphp
+
                 <figure
                     @class([
                         'group relative overflow-hidden rounded-3xl border border-cream-200 bg-coffee-950 shadow-sm',
-                        'md:col-span-2 lg:col-span-2 lg:row-span-2 min-h-[300px] lg:min-h-[420px]' => $index === 0,
-                        'aspect-[4/3]' => $index > 0,
+
+                        // Nature's Corner: besar di kiri
+                        'h-[420px] md:col-start-1 md:row-start-1 md:row-span-2 md:h-full' => $isNature,
+
+                        // Behind Every Cup: kanan atas
+                        'h-[280px] md:col-start-2 md:row-start-1' => $isBehind,
+
+                        // Foto lainnya: kanan bawah
+                        'h-[280px] md:col-start-2 md:row-start-2' => !$isNature && !$isBehind,
                     ])
                 >
                     <img
@@ -40,11 +58,18 @@
                     <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-coffee-950/85 via-coffee-950/20 to-transparent"></div>
 
                     <figcaption class="absolute inset-x-0 bottom-0 p-5 sm:p-6">
-                        <h3 class="text-base font-bold text-cream-50 sm:text-lg">{{ $photo['title'] }}</h3>
-                        <p class="mt-1 text-xs leading-relaxed text-cream-200/90 sm:text-sm">{{ $photo['caption'] }}</p>
+                        <h3 class="text-base font-bold text-cream-50 sm:text-lg">
+                            {{ $photo['title'] }}
+                        </h3>
+
+                        <p class="mt-1 text-xs leading-relaxed text-cream-200/90 sm:text-sm">
+                            {{ $photo['caption'] }}
+                        </p>
                     </figcaption>
                 </figure>
+
             @endforeach
         </div>
+
     </div>
 </section>

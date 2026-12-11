@@ -116,19 +116,19 @@ return [
     */
     'menu' => [
         [
-            'name' => 'Kopi Susu eL Tama',
+            'name' => 'Bestari Coffee',
             'category' => 'Signature',
-            'price' => 18000,
-            'description' => 'Perpaduan espresso house blend, susu segar creamy, dan gula aren pilihan.',
-            'image' => '/images/menu/kopi-susu.jpg',
+            'price' => 20000,
+            'description' => 'Perpaduan espresso house blend, susu segar creamy.',
+            'image' => '/images/menu/Bestari-Coffee.jpg',
             'is_favorite' => true,
         ],
         [
-            'name' => 'Americano Dingin',
-            'category' => 'Kopi Hitam',
-            'price' => 15000,
-            'description' => 'Seduhan espresso ganda dengan air dingin yang bersih, ringan, dan menyegarkan.',
-            'image' => '/images/menu/americano.jpg',
+            'name' => 'Lemon Rock',
+            'category' => 'Americano Series',
+            'price' => 23000,
+            'description' => 'A refreshing combination of citrus and coffee, served to brighten your day.',
+            'image' => '/images/menu/Lemon-Rock.jpg',
             'is_favorite' => true,
         ],
         [
@@ -156,17 +156,18 @@ return [
     */
     'gallery' => [
         [
-            'title' => 'Bar Seduh Minimalis',
-            'caption' => 'Area peracikan kopi yang bersih, rapi, dan terbuka untuk setiap pengunjung.',
+            'title' => 'Behind Every Cup',
+            'caption' => 'A welcoming coffee bar where every cup is prepared with care, served in a warm and comfortable atmosphere..',
             'image' => '/images/gallery/bar-seduh.jpg',
         ],
         [
-            'title' => 'Sudut Duduk Kayu Hangat',
-            'caption' => 'Meja dan kursi kayu di tepi jendela dengan cahaya alami yang nyaman.',
+            'title' => "Nature's Corner",
+            'caption' => 'A cozy corner with natural wooden textures and soft daylight. The perfect spot to slow down, have a conversation, and enjoy the moment.',
             'image' => '/images/gallery/sudut-duduk.jpg',
         ],
         [
             'title' => 'Sajian Kopi Susu Harian',
+
             'caption' => 'Disajikan segar sepanjang hari dari pukul 09.00 hingga 23.00 WIB.',
             'image' => '/images/hero/eltama-hero.jpg',
         ],
