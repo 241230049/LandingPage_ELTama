@@ -1,0 +1,100 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+@source '../js/**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    /* Palet Utama: Cokelat Tua Kopi */
+    --color-coffee-950: #231710;
+    --color-coffee-900: #332117;
+    --color-coffee-800: #4A3022;
+    --color-coffee-700: #634230;
+    --color-coffee-600: #7D5640;
+    --color-coffee-200: #DFD2C5;
+
+    /* Palet Latar: Krem Hangat */
+    --color-cream-50: #FCF9F4;
+    --color-cream-100: #F6F0E6;
+    --color-cream-200: #ECE2D2;
+    --color-cream-300: #DDD0BC;
+
+    /* Warna Aksen: Terracotta */
+    --color-terracotta-50: #FDF3EF;
+    --color-terracotta-100: #F9E3DA;
+    --color-terracotta-500: #C85D3B;
+    --color-terracotta-600: #B14B2B;
+    --color-terracotta-700: #8F3B21;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-cream-50);
+        color: var(--color-coffee-950);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+    }
+}
+
+/* Latar hangat lembut untuk hero & highlight */
+.bg-eltama-warm {
+    background-image:
+        radial-gradient(circle at 85% 15%, rgba(200, 93, 59, 0.12), transparent 45%),
+        radial-gradient(circle at 10% 85%, rgba(74, 48, 34, 0.06), transparent 45%);
+}
+
+.bg-eltama-espresso {
+    background-image:
+        radial-gradient(circle at 90% 10%, rgba(200, 93, 59, 0.24), transparent 45%),
+        radial-gradient(circle at 10% 90%, rgba(125, 86, 64, 0.16), transparent 50%);
+}
+
+/* Animasi halus saat elemen masuk ke layar */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-up {
+    animation: fadeUp 0.6s ease-out both;
+}
+
+.reveal-pending {
+    opacity: 0;
+    transform: translateY(16px);
+}
+
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .animate-fade-up,
+    .reveal-pending,
+    .reveal-visible {
+        animation: none;
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
